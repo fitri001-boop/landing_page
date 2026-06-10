@@ -1,0 +1,34 @@
+@font-face {
+    font-family: 'PoppinsCustom';
+    src: url('/fonts/AVENGEANCE HEROIC AVENGER AT.ttf');
+}
+
+.body{
+    background-image: url('/asset/my_dasyat_diri_gueh.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: auto;
+    margin: 0;
+}
+
+.my_dasyat_gueh {
+    width: 100%;
+    height: auto;
+
+    background-image: url('gambar.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.text-hero {
+    font-family: 'PoppinsCustom';
+    font-size: 70px;
+    color: rgb(9, 27, 41);
+    position: absolute;
+    top: 500px;
+    left: 140px;
+    -webkit-text-stroke: 2px rgb(169, 201, 206);
+    letter-spacing: 3px;
+}
